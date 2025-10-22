@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sistema Escolar - Página de Acesso</title>
+</head>
+<body>
+  <h1>SIGE - Sistema de Gestão Escolar</h1>
+  <p>Esta é a página estática mínima para implantação no Firebase Hosting.</p>
+  <p>O front-end pode usar o arquivo <code>web/firebase.js</code> para inicializar o Firebase.</p>
+  <hr />
+  <div id="conteudo">
+    <p>Carregando lista de usuários (exemplo) ...</p>
+  </div>
+
+  <script type="module">
+    import { app, analytics } from './firebase.js';
+
+    // Placeholder: você pode adicionar chamadas Firestore aqui (client-side)
+    document.getElementById('conteudo').innerHTML += '<p>Firebase inicializado.</p>';
+  </script>
+</body>
+</html>
