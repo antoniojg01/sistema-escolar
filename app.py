@@ -6138,52 +6138,37 @@ class SistemaSuperUsuario:
         self.pools_mineracao.extend(pools_teste)
 
     def estilo_botoes(self):
-        """Injeta CSS para estilizar os botões"""
         st.markdown("""
             <style>
             .botao-container {
                 display: flex;
-                gap: 12px;
-                margin: 16px 0;
                 flex-wrap: wrap;
+                gap: 20px;
+                justify-content: center;
+                margin: 32px 0 24px 0;
             }
-            
-            .btn-info .stButton > button {
-                background-color: #E3F2FD !important;
-                border: 1px solid #90CAF9 !important;
-                border-radius: 8px !important;
-                padding: 12px 16px !important;
-                cursor: pointer !important;
-                display: flex !important;
-                align-items: center !important;
-                gap: 8px !important;
-                font-weight: 600 !important;
-                color: #1565C0 !important;
-                transition: all 0.3s ease !important;
+            .btn-minimal {
+                background: #f5e9e2;
+                border: none;
+                border-radius: 16px;
+                padding: 18px 32px;
+                font-size: 1.08em;
+                font-weight: 500;
+                color: #6d5d4b;
+                box-shadow: 0 2px 8px #0001;
+                cursor: pointer;
+                transition: box-shadow 0.2s, transform 0.2s;
+                margin-bottom: 8px;
+                min-width: 180px;
+                text-align: center;
+                outline: none;
+                text-decoration: none;
+                display: inline-block;
             }
-            
-            .btn-success .stButton > button {
-                background-color: #E8F5E9 !important;
-                border: 1px solid #81C784 !important;
-                color: #2E7D32 !important;
-            }
-            
-            .btn-warning .stButton > button {
-                background-color: #FFF3E0 !important;
-                border: 1px solid #FFB74D !important;
-                color: #E65100 !important;
-            }
-            
-            .btn-error .stButton > button {
-                background-color: #FFEBEE !important;
-                border: 1px solid #EF5350 !important;
-                color: #C62828 !important;
-            }
-            
-            .btn-info .stButton > button:hover, .btn-success .stButton > button:hover, 
-            .btn-warning .stButton > button:hover, .btn-error .stButton > button:hover {
-                transform: translateY(-2px) !important;
-                box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+            .btn-minimal:hover {
+                box-shadow: 0 6px 18px #0002;
+                transform: translateY(-2px);
+                background: #f8ede7;
             }
             </style>
         """, unsafe_allow_html=True)
